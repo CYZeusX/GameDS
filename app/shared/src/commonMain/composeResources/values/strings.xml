@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">GameDS</string>
+    <string name="brand_watermark">GameDS&#8482;</string>
+
+    <string name="tetris_start_button">Tetris!</string>
+    <string name="tetris_speed_format">Speed: %1$s</string>
+    <string name="tetris_speed_slow">Slow</string>
+    <string name="tetris_speed_normal">Normal</string>
+    <string name="tetris_speed_fast">Fast</string>
+    <string name="tetris_speed_turbo">Turbo</string>
+
+    <string name="tetris_hud_score_label">score:</string>
+    <string name="tetris_hud_lines_label">lines:</string>
+    <string name="tetris_hud_hold_label">hold:</string>
+    <string name="tetris_hud_next_label">next:</string>
+    <string name="tetris_game_over_title">Game Over</string>
+    <string name="tetris_game_over_retry">Play Again</string>
+    <string name="tetris_wireless_linked_badge">Pad: %1$s</string>
+
+    <string name="toolbar_cd_orientation">Switch Vertical or Horizontal Orientation</string>
+    <string name="toolbar_cd_theme">Switch Light or Dark Mode</string>
+    <string name="toolbar_cd_pause">Pause Game</string>
+    <string name="toolbar_cd_settings">Open Settings</string>
+
+    <string name="pause_title">Pause</string>
+    <string name="pause_resume">Resume</string>
+    <string name="pause_restart">Restart</string>
+    <string name="pause_connect_controller">Controller</string>
+    <string name="pause_controller_connected">Linked: %1$s</string>
+    <string name="pause_quit_game">Quit Game</string>
+
+    <string name="setting_title">Setting</string>
+    <string name="setting_theme_light">Light</string>
+    <string name="setting_theme_dark">Dark</string>
+    <string name="setting_block_bevel">Block</string>
+    <string name="setting_block_emoji">Emoji</string>
+    <string name="setting_close">Done</string>
+
+    <string name="pairing_hub_title">Virtual Controller</string>
+    <string name="pairing_hub_subtitle">Connect a second device over an offline Local-Only Wi-Fi Hotspot.</string>
+    <string name="pairing_hub_host_title">Host on This Monitor</string>
+    <string name="pairing_hub_host_desc">Show a hotspot QR code so another phone controls this Tetris game.</string>
+    <string name="pairing_hub_host_action">Show Host QR Code</string>
+    <string name="pairing_hub_controller_title">Use as Virtual Controller</string>
+    <string name="pairing_hub_controller_desc">Scan another device\'s Host QR code to unlock the dedicated controller pad.</string>
+    <string name="pairing_hub_controller_action">Scan Host QR Code</string>
+    <string name="pairing_hub_connected_host">Controller Connected: %1$s (%2$s)</string>
+    <string name="pairing_hub_disconnect_host">Disconnect Controller</string>
+    <string name="pairing_hub_back_to_pause">Back to Pause</string>
+
+    <string name="host_starting_hotspot">Starting Local-Only Wi-Fi Hotspot…</string>
+    <string name="host_qr_title">Scan with Controller Device</string>
+    <string name="host_qr_subtitle">Once the controller joins and handshakes, it unlocks its Virtual Controller UI automatically.</string>
+    <string name="host_qr_content_desc">GameDS Hotspot Pairing QR Code</string>
+    <string name="host_network_ssid_label">SSID</string>
+    <string name="host_network_ip_label">Host IP</string>
+    <string name="host_network_ip_auto">Auto (DHCP on connect)</string>
+    <string name="host_network_port_label">TCP Port</string>
+    <string name="host_network_lan_mode">Local LAN</string>
+    <string name="host_copy_pairing_uri">Copy Pairing Link</string>
+    <string name="host_copied_pairing_uri">Pairing Link Ready</string>
+    <string name="host_waiting_badge">Waiting for Controller…</string>
+
+    <string name="scanner_title">Scan Host QR Code</string>
+    <string name="scanner_subtitle">Point camera at the Host QR code (from Pause → Controller) to join its local hotspot.</string>
+    <string name="scanner_manual_toggle">Enter Pairing Link Manually</string>
+    <string name="scanner_manual_hide">Hide Manual Input</string>
+    <string name="scanner_manual_placeholder">gameds://pair?v=1&amp;…</string>
+    <string name="scanner_manual_connect">Connect</string>
+    <string name="scanner_connecting_wifi">Joining Hotspot %1$s…</string>
+    <string name="scanner_opening_socket">Opening Low-Latency TCP Socket…</string>
+    <string name="scanner_handshaking">Verifying Session Handshake…</string>
+
+    <string name="controller_ip_prefix">IP</string>
+    <string name="controller_battery_format">%1$d%</string>
+    <string name="controller_btn_a">A</string>
+    <string name="controller_btn_b">B</string>
+    <string name="controller_btn_x">X</string>
+    <string name="controller_btn_y">Y</string>
+    <string name="controller_btn_l1">L1</string>
+    <string name="controller_btn_r1">R1</string>
+    <string name="controller_btn_ip">IP</string>
+    <string name="controller_cd_dpad">Directional Pad</string>
+    <string name="controller_cd_abxy">ABXY Action Buttons</string>
+    <string name="controller_cd_left_stick">Left Analog Stick</string>
+    <string name="controller_cd_right_stick">Right Analog Stick</string>
+    <string name="controller_cd_shoulders">Shoulder Bumpers</string>
+    <string name="controller_cd_l1_trigger">L1 Trigger Rotate Anti-Clockwise</string>
+    <string name="controller_cd_r1_trigger">R1 Trigger Rotate Clockwise</string>
+    <string name="controller_cd_sequence_btn">Toggle Predefined String Sequence Loop</string>
+    <string name="controller_cd_ip_btn">Show Connection Details</string>
+    <string name="controller_cd_select_btn">Select Button</string>
+    <string name="controller_cd_menu_btn">Controller Menu</string>
+
+    <string name="controller_overlay_sequence_active">AUTO-LOOP ACTIVE</string>
+    <string name="controller_menu_title">Controller Session</string>
+    <string name="controller_menu_host_label">Connected Host: %1$s (%2$s:%3$d)</string>
+    <string name="controller_menu_sequence_start">Start String Sequence Loop Test</string>
+    <string name="controller_menu_sequence_stop">Stop String Sequence Loop Test</string>
+    <string name="controller_menu_disconnect">Disconnect &amp; Return to Game</string>
+    <string name="controller_menu_close">Resume Controller</string>
+
+    <string name="common_cancel">Cancel</string>
+    <string name="common_disconnect">Disconnect</string>
+    <string name="common_retry">Retry</string>
+
+    <string name="error_title">Connection Issue</string>
+    <string name="error_permission_required">Nearby Wi-Fi Devices (and Camera for QR scanning) permissions are required to establish a Local-Only Hotspot connection.</string>
+    <string name="error_location_disabled">Please enable system Location Services (required by Android 12 for Local-Only Hotspot).</string>
+    <string name="error_hotspot_incompatible">Cannot start Local-Only Hotspot while regular Wi-Fi Tethering Hotspot is active. Turn off mobile hotspot and retry.</string>
+    <string name="error_hotspot_failed">Unable to start Local-Only Wi-Fi Hotspot on this device. Ensure Wi-Fi hardware is enabled.</string>
+    <string name="error_wifi_association">Could not join the Host Local-Only Hotspot. Approve the system Wi-Fi prompt and keep devices nearby.</string>
+    <string name="error_invalid_qr">The scanned QR code is not a valid GameDS pairing code.</string>
+    <string name="error_socket_failed">Joined Wi-Fi, but could not reach the Host TCP server. Please rescan the latest QR code.</string>
+    <string name="error_handshake_rejected">Session token expired or rejected by Host. Rescan the current QR code on the Host screen.</string>
+    <string name="error_peer_disconnected">Connection to Host ended. Returned to Pause menu.</string>
+    <string name="error_unsupported_platform">Local-Only Wi-Fi Hotspot pairing is supported on Android and Desktop LAN targets.</string>
+</resources>
